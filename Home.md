@@ -3,18 +3,18 @@ Welcome to the chronoverse wiki!
 **Released Versions**
 
 rc-v1.1.0
-* Add About view
-* Add Awards view
-* Implement awards logic
+* Add _About_ view
+* Add _Awards_ view
+* Implement _Awards_ logic
 
 rc-v1.2.0
 * Add Redux
-* Add Select Game view
-* Add Spacerace game mode
+* Add _Select Game_ view
+* Add _SpaceRace_ Game mode
 * Add lock to modes (Awards)
 * Fix localstorage
 * Add Sounds
-* Move SpaceRace ship with sensor
+* Move _SpaceRace_ ship with sensor
 
 rc-v1.2.5
 * Refactor components
@@ -28,6 +28,12 @@ rc-v1.2.6
 * Add language and sound settings
 * Add settings view
 
+rc-v1.2.8
+* Add AI _Battle_ Game mode
+* Add Life Score to the score panel (progress bar indicator)
+* Use Life Score in _Battle_ Game mode
+* Update dependencies
+* Fix decimal format and select game scroll for web
 
 ***
 
@@ -35,9 +41,7 @@ rc-v1.2.6
 
 rc-v1.3.0
 * Use array objects for each component values.
-* Add AI Battle game mode (mode logic | Update control panel for this mode)
-* Add lock to new mode (Achievements)
-* Implement damage logic (progress bar indicator)
+* Implement _two-players online_ Game mode.
 
 
 ***
