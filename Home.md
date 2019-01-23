@@ -4,7 +4,7 @@ Da un recorrido en el universo con la nave espacial _CH-RON0S_, la nave espacial
 Logra la mejor puntuación destruyendo los asteroides y busca ayuda de las habilidades especiales que dan aún más emoción al juego. ¡Ah! Ten cuidado con algunos enemigos que podrían aparecer en tu viaje.
 ¡Que inicie la aventura! 🚀
 
----
 Inspirado en el popular juego de asteroides y personalizado para un nuevo modo de juego con el cual espero pases una agradable diversión.
 
 ¡Gracias por jugar! 😄
+---
