@@ -27,3 +27,83 @@ Inspirado en el popular juego de asteroides y personalizado para un nuevo modo d
         </td>
     </tr>
 </table>
+
+<b>Modos de Juego</b>
+<table>
+    <tr>
+        <td> - </td>
+        <td>
+            Clásico 
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>
+            Carrera 
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>
+            Batalla
+        </td>
+    </tr>
+</table>
+
+<b>Habilidades</b>
+<table>
+    <tr>
+        <td> - </td>
+        <td>
+            Escudo
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>
+            Disparo Gigante
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>
+            Disparo Rápido
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>
+            Nave Gigante
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>
+            Nave Veloz
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>
+            Disparo Rebotador
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>
+            Disparo Mejorado
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>
+            Bono de Tiempo
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>
+            Anillo de Fuego
+        </td>
+    </tr>
+</table>
