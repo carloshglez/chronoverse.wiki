@@ -15,11 +15,15 @@ Inspirado en el popular juego de asteroides y personalizado para un nuevo modo d
     <tr>
         <td> - </td>
         <td>
-            <b><i>CH-RON05</i></b><br>la nave espacial de la era futura construida con un sistema de defensa y armamento de ultima generación.
+            <b><i>CH-RON05</i></b><br>
+            La nave espacial de la era futura construida con un sistema de defensa y armamento de ultima generación para adentrarte en una aventura de acción y estrategia. Construida con materiales de alta resistencia y capaz de adaptarse a diferentes energías cósmicas le permite ser la opción para detener amenazas de meteoritos y naves enemigas. Su armamento le permite usar diferentes técnicas de ataque y su escudo de defensa la hacen una nave única en el universo.
         </td>
     </tr>
     <tr>
         <td> - </td>
-        <td>Hi!</td>
+        <td>
+            <b>Enemigos</b><br>
+            Revelados como clones de naves de defensa, son aliados de fuerzas malignas que amenazan la paz del universo. Tienen dos técnicas de ataque: cazador y explorador. Los cazadores siguen a tu nave y le disparan intentando destruirla a toda costa y los exploradores solamente apuntarán a tu nave para disparar a distancia.
+        </td>
     </tr>
 </table>
