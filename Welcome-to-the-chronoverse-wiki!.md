@@ -1,5 +1,3 @@
-Welcome to the chronoverse wiki!
-
 **Released Versions**
 
 rc-v1.1.0
