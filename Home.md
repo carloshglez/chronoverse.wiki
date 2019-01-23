@@ -8,7 +8,7 @@ Inspirado en el popular juego de asteroides y personalizado para un nuevo modo d
 
 ¡Gracias por jugar! 😄
 
----
+<hr>
 
 <b>Naves Espaciales</b>
 <table>
