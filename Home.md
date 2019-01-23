@@ -9,3 +9,17 @@ Inspirado en el popular juego de asteroides y personalizado para un nuevo modo d
 ¡Gracias por jugar! 😄
 
 ---
+
+<b>Naves Espaciales</b>
+<table>
+    <tr>
+        <td> - </td>
+        <td>
+            <b><i>CH-RON05</i></b><br>la nave espacial de la era futura construida con un sistema de defensa y armamento de ultima generación.
+        </td>
+    </tr>
+    <tr>
+        <td> - </td>
+        <td>Hi!</td>
+    </tr>
+</table>
