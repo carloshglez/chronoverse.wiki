@@ -33,6 +33,9 @@ rc-v1.2.8
 * Update dependencies
 * Fix decimal format and select game scroll for web
 
+rc-v1.2.9
+* Apply some Google new policies
+
 ***
 
 **Next Versions...**
@@ -50,6 +53,7 @@ npm install
 npm run-script build-prod
 cordova platform add android
 cordova build android --release
+cp platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk C:\Users\CarlosHoracio\Desktop\app-release-unsigned.apk
 cd C:\Users\CarlosHoracio\AppData\Local\Android\Sdk\build-tools\27.0.3
 .\zipalign.exe -v -p 4 C:\Users\CarlosHoracio\Desktop\app-release-unsigned.apk C:\users\CarlosHoracio\Desktop\android-aligned.apk
 .\apksigner.bat sign --ks C:\Users\CarlosHoracio\Proyectos\Util\my-release-key.jks --out C:\Users\CarlosHoracio\Desktop\Chronoverse.apk C:\Users\CarlosHoracio\Desktop\android-aligned.apk
