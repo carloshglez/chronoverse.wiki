@@ -71,3 +71,5 @@ cd C:\Users\CarlosHoracio\AppData\Local\Android\Sdk\build-tools\30.0.3\
 .\zipalign.exe -v -p 4 C:\Users\CarlosHoracio\Desktop\app-release.aab C:\users\CarlosHoracio\Desktop\android-aligned.aab
 .\apksigner.bat sign --min-sdk-version 19 --ks C:\Users\CarlosHoracio\Proyectos\Util\my-release-key.jks --out C:\Users\CarlosHoracio\Desktop\Chronoverse.aab C:\Users\CarlosHoracio\Desktop\android-aligned.aab
 ```
+
+[apksigner info](https://developer.android.com/studio/command-line/apksigner)
