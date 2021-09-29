@@ -36,11 +36,16 @@ rc-v1.2.8
 rc-v1.2.9
 * Apply some Google new policies
 
+rc-v1.3.0
+* Update dependencies
+* Update cordova for android 11 building
+* Fix select game bug affecting "Battle" required score
+
 ***
 
 **Next Versions...**
 
-rc-v1.3.0
+rc-v1.4.0
 * Use array objects for each component values.
 * Implement _two-players online_ Game mode.
 
@@ -53,8 +58,16 @@ npm install
 npm run-script build-prod
 cordova platform add android
 cordova build android --release
+
+// LEGACY STEPS
 cp platforms\android\app\build\outputs\apk\release\app-release-unsigned.apk C:\Users\CarlosHoracio\Desktop\app-release-unsigned.apk
 cd C:\Users\CarlosHoracio\AppData\Local\Android\Sdk\build-tools\27.0.3
-.\zipalign.exe -v -p 4 C:\Users\CarlosHoracio\Desktop\app-release-unsigned.apk C:\users\CarlosHoracio\Desktop\android-aligned.apk
-.\apksigner.bat sign --ks C:\Users\CarlosHoracio\Proyectos\Util\my-release-key.jks --out C:\Users\CarlosHoracio\Desktop\Chronoverse.apk C:\Users\CarlosHoracio\Desktop\android-aligned.apk
+.\zipalign.exe -v -p 4 C:\Users\CarlosHoracio\Desktop\app-release.aab C:\users\CarlosHoracio\Desktop\android-aligned.aab
+.\apksigner.bat sign --ks C:\Users\CarlosHoracio\Proyectos\Util\my-release-key.jks --out C:\Users\CarlosHoracio\Desktop\Chronoverse.aab C:\Users\CarlosHoracio\Desktop\android-aligned.aab
+
+// NEW STEPS
+cp platforms\android\app\build\outputs\bundle\release\app-release.aab C:\Users\CarlosHoracio\Desktop\app-release.aab
+cd C:\Users\CarlosHoracio\AppData\Local\Android\Sdk\build-tools\30.0.3\
+.\zipalign.exe -v -p 4 C:\Users\CarlosHoracio\Desktop\app-release.aab C:\users\CarlosHoracio\Desktop\android-aligned.aab
+.\apksigner.bat sign --min-sdk-version 19 --ks C:\Users\CarlosHoracio\Proyectos\Util\my-release-key.jks --out C:\Users\CarlosHoracio\Desktop\Chronoverse.aab C:\Users\CarlosHoracio\Desktop\android-aligned.aab
 ```
