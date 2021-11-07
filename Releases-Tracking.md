@@ -41,6 +41,10 @@ rc-v1.3.0
 * Update cordova for android 11 building
 * Fix select game bug affecting "Battle" required score
 
+rc-v1.3.1
+* Add adaptative icon
+* Use app bundle
+
 ***
 
 **Next Versions...**
